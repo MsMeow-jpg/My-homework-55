@@ -1,0 +1,19 @@
+{
+  "name": "homework-55",
+  "version": "1.0.0",
+  "description": "JavaScript homework 55 async file system functions",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "fs",
+    "async-await",
+    "homework"
+  ],
+  "author": "",
+  "license": "ISC"
+}
